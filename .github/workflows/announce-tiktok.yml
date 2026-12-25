@@ -1,0 +1,25 @@
+name: Announce TikTok
+
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "Paste your TikTok video link"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Post it in Discord
+        env:
+          ANNOUNCE_WEBHOOK_URL: ${{ secrets.ANNOUNCE_WEBHOOK_URL }}
+          TIKTOK_URL: ${{ inputs.link }}
+        run: python3 bot.py --tiktok
