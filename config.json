@@ -2,8 +2,8 @@
   "place_id": 81656182193120,
   "ping_role_id": null,
   "tiktok_profile": "https://www.tiktok.com/@graveyardshiftstudios",
-  "bot_name": "Night Shift Updates",
-  "bot_avatar_url": null,
+  "bot_name": "Night Shift: Lost & Found",
+  "bot_avatar_url": "https://raw.githubusercontent.com/tajounG/night-shift-update-bot/main/avatar.png",
   "color": "#6C4BFF",
   "default_text": "A new update is live. Hop in and see what changed!",
   "settle_minutes": 10
